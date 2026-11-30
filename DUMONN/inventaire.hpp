@@ -14,7 +14,7 @@ public:
 	void ajouter_argent(int montant);
 	void retirer_argent(int montant);
 	void ajouter_elec(int montant);
-	void retirer_elec();
+	void retirer_elec(int montant);
 	int getArgent();
 	int getElec();
 };

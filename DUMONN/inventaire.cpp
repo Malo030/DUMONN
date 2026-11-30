@@ -38,7 +38,7 @@ void Inventaire::retirer_argent(int montant) {
 void Inventaire::ajouter_elec(int montant) {
 	quantite_elec += montant;
 };
-void Inventaire::retirer_elec() {
+void Inventaire::retirer_elec(int montant) {
 	try {
 		quantite_elec = quantite_elec - montant;
 		quantite_elec > 0;
