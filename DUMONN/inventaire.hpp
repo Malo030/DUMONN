@@ -3,18 +3,18 @@
 
 class Inventaire {
 private:
+	int nb_items = 0;
 	int quantite_elec;
 	int argent;
 	char Ressources[];
 
 public:
-	void ajouter_Ressource();
-	char retirer_Ressource();
-	void ajouter_argent();
-	void retirer_argent();
-	void ajouter_elec();
+	void ajouter_Ressource(char res);
+	char retirer_Ressource(char res);
+	void ajouter_argent(int montant);
+	void retirer_argent(int montant);
+	void ajouter_elec(int montant);
 	void retirer_elec();
 	int getArgent();
 	int getElec();
-	char getRessources();
 };

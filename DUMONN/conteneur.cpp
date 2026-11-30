@@ -29,7 +29,7 @@ char Conteneur::retirerRessource(char Ressource) {
 				Stockage[j + 1] = temp;
 			}
 			// -------> Supprimer le dernier élément du tableau
-			// -------> Retirer la ressource de l'inventaire 
+			// -------> Retirer la ressource de l'inventaire   ????? Pas sur... 
 			nb_items--;
 			return Ressource;
 		}
