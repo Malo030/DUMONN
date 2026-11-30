@@ -1,15 +1,17 @@
 #include <iostream>
 #pragma once
+#include <string>
 
-class Ressource{
+class Ressource {
 private:
 	std::string nom;
 	int quantite;
 	int valeur;
 public:
-	int ajouterQuantite();
-	int retirerQuantite();
-	int getValeur();
-	std::string getNom();
-	int getQuantite();
-}
+	Ressource(const std::string& nom, int quantite, int valeur);
+	void ajouterQuantite(int montant);
+	void retirerQuantite(int montant);
+	int getValeur() const;
+	std::string getNom() const;
+	int getQuantite() const;
+};
